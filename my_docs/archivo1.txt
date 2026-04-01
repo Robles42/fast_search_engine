@@ -1,0 +1,1 @@
+Rust es potente y seguro.

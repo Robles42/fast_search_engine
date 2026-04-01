@@ -1,0 +1,15 @@
+[package]
+name = "fast_search_engine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# El servidor web y manejo de rutas
+axum = "0.7"
+# El runtime asíncrono para manejar miles de peticiones
+tokio = { version = "1.0", features = ["full"] }
+# Para procesar JSON en la web
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# Lo que ya usábamos
+rayon = "1.8"
